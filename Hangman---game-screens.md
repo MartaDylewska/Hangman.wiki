@@ -10,4 +10,5 @@
 <h5>When one person looses - the other picture comes up</h5>
 [[https://github.com/MartaDylewska/Hangman/blob/master/src/main/resources/OneLost.PNG|alt=onelost]]
 <h5>After two games were played, picture presents the final result</h5>
-[[https://github.com/MartaDylewska/Hangman/blob/master/src/main/resources/Result.PNG|alt=result]]
+[[https://github.com/MartaDylewska/Hangman/blob/master/src/main/resources/Result_lost.PNG|alt=resultLost]]
+[[https://github.com/MartaDylewska/Hangman/blob/master/src/main/resources/Result_won.PNG|alt=resultWon]]
